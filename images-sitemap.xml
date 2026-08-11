@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Image sitemap for Google Images. Update URLs when replacing placeholders with final images. -->
+  <url>
+    <loc>https://www.africanphotosandvideos.com.ng/images.html#transportation</loc>
+    <image:image>
+      <image:loc>https://www.africanphotosandvideos.com.ng/assets/images/thumbs/transport1.jpg</image:loc>
+      <image:caption>Buses at a market in West Africa</image:caption>
+      <image:title>Transportation — West Africa</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.africanphotosandvideos.com.ng/blog/sample-post.html</loc>
+    <image:image>
+      <image:loc>https://www.africanphotosandvideos.com.ng/assets/images/blog/sample-feature.jpg</image:loc>
+      <image:caption>Vendor arranging fruit at market</image:caption>
+    </image:image>
+  </url>
+</urlset>
